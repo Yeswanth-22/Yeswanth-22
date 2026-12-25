@@ -1,14 +1,10 @@
+# Hi, I'm Peddi Yeswanth
 
-<h1 align="center">Hi, I'm Peddi Yeswanth</h1>
+### Computer Science Student | Software Developer | Backend Development
 
-<h3 align="center">
-  Software Developer | Java Backend Developer
-</h3>
+I am a Computer Science and Engineering student at **KL University**, passionate about software development, backend engineering, and building practical technology solutions.
 
-<p align="center">
-  Focused on building scalable backend applications,
-  distributed systems, and reliable software solutions.
-</p>
+I enjoy transforming ideas into functional applications through problem-solving, software design, and continuous learning.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">LinkedIn</a> ·
@@ -21,105 +17,62 @@
 
 ## About Me
 
-I am a Computer Science and Engineering student at KL University
-with a strong interest in Software Engineering and Backend Development.
-
-My primary focus is on developing backend applications using
-Java and Spring Boot, designing RESTful APIs, and working with
-microservices-based architectures. I also have experience with
-frontend development using React.js and building cloud-based
-solutions using AWS.
-
-I enjoy solving complex programming problems, exploring new
-technologies, and developing practical applications that address
-real-world challenges.
-
-- Pursuing B.Tech in Computer Science and Engineering.
-- CGPA: 9.46/10.
-- Strong foundation in Data Structures, Algorithms and OOP.
-- Solved 200+ problems on LeetCode and CodeChef.
-- Interested in Backend Engineering, Cloud Computing and DevOps.
+- Pursuing B.Tech in Computer Science and Engineering at KL University.
+- Maintaining a CGPA of **9.46/10**.
+- Focused on Java, Spring Boot and Backend Development.
+- Exploring Microservices, Cloud Computing and DevOps.
+- Experienced in developing applications using React.js and REST APIs.
+- Solved **200+ coding problems** on LeetCode and CodeChef.
+- Interested in building scalable applications and learning modern technologies.
 
 ---
 
 ## Technical Skills
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
-
-### Cloud & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions" />
-</p>
-
-### Development Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,spring,react,js,html,css,mysql,postgres,aws,docker,githubactions,git,github,vscode,postman" />
 </p>
 
 ---
 
 ## Featured Projects
 
-### CostGuard — AWS Cost Monitoring and Guardrails
+### CostGuard
+**AWS Cost Monitoring and Guardrails**
 
-Cloud cost monitoring application designed to identify unusual
-AWS spending patterns and help prevent unexpected expenditure.
+Cloud cost monitoring application designed to identify unusual AWS spending patterns and help prevent unexpected cloud expenditure.
 
 - Implemented serverless backend processing.
 - Integrated AWS Cost Explorer and CloudWatch.
 - Developed cost-related notification workflows using Amazon SNS.
 
-**Technologies:** React.js, AWS Lambda, API Gateway,
-Cost Explorer, CloudWatch, SNS.
+**Tech Stack:** React.js, AWS Lambda, API Gateway, CloudWatch, SNS.
 
-### DriveEase — Fleet Operations Management System
+### DriveEase
+**Fleet Operations Management System**
 
-Backend-focused fleet management application for managing
-vehicles, users and booking workflows.
+Backend-focused application for managing vehicles, users and booking workflows.
 
 - Developed REST APIs using Spring Boot.
 - Organized application functionality into microservices.
 - Containerized application components using Docker.
 - Configured GitHub Actions for continuous integration.
 
-**Technologies:** Java, Spring Boot, MySQL,
-Microservices, Docker, GitHub Actions.
+**Tech Stack:** Java, Spring Boot, MySQL, Microservices, Docker.
 
-### FarmConnect — Farmer-to-Buyer Platform
+### FarmConnect
+**Farmer-to-Buyer Web Platform**
 
-Web application connecting farmers with local buyers.
+A web platform connecting farmers with local buyers.
 
 - Developed responsive interfaces using React.js.
 - Built reusable frontend components.
 - Deployed the application using Vercel.
 
-**Technologies:** React.js, JavaScript, Vercel.
+**Tech Stack:** React.js, JavaScript, Vercel.
 
 ### Election Management System
+**Election and Voter Management**
 
 Backend application for managing election and voter records.
 
@@ -127,22 +80,7 @@ Backend application for managing election and voter records.
 - Designed relational database schemas.
 - Integrated MySQL for persistent data storage.
 
-**Technologies:** Java, Spring Boot, MySQL.
-
----
-
-## Achievements
-
-- Solved 200+ coding problems on LeetCode and CodeChef.
-- Certificate of Appreciation — Smart India Hackathon 2025, KL University.
-
----
-
-## Certifications
-
-- AWS Certified Cloud Practitioner (CLF-C02) — AWS.
-- GitHub Copilot Certification — GitHub.
-- Operating Systems Basics — Cisco Networking Academy.
+**Tech Stack:** Java, Spring Boot, MySQL.
 
 ---
 
@@ -150,14 +88,32 @@ Backend application for managing election and voter records.
 
 **KL University**
 
-Bachelor of Technology — Computer Science and Engineering
+Bachelor of Technology in Computer Science and Engineering
 
 2024 – 2028 | CGPA: 9.46/10
 
 ---
 
+## Achievements
+
+- Solved 200+ coding problems on LeetCode and CodeChef.
+- Certificate of Appreciation – Smart India Hackathon 2025, KL University.
+
+---
+
+## Certifications
+
+- AWS Certified Cloud Practitioner (CLF-C02)
+- GitHub Copilot Certification
+- Operating Systems Basics – Cisco Networking Academy
+
+---
+
+<p align="center">
+  <b>Learning, Building and Growing as a Software Developer.</b>
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">LinkedIn</a> ·
-  <a href="mailto:2400031534cse1@gmail.com">Email</a> ·
-  <a href="https://github.com/Yeswanth-22">GitHub</a>
+  <a href="mailto:2400031534cse1@gmail.com">Email</a>
 </p>
