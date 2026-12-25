@@ -1,159 +1,124 @@
 
-<h1 align="center">Hi 👋, I'm Peddi Yeswanth</h1>
+<h1 align="center">Peddi Yeswanth</h1>
 
-<h3 align="center">
-  Software Developer | Java Backend Developer
-</h3>
+<h3 align="center">Software Developer | Backend Engineering</h3>
 
 <p align="center">
-  Building scalable backend applications and practical software solutions.
+  Java · Spring Boot · Microservices · React.js · AWS · Docker
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Yeswanth-22">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">LinkedIn</a> ·
+  <a href="https://github.com/Yeswanth-22">GitHub</a> ·
+  <a href="https://leetcode.com/u/kl_2400031534/">LeetCode</a> ·
+  <a href="https://www.codechef.com/users/yeswanth_22">CodeChef</a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Computer Science and Engineering student at KL University.
-- 📊 CGPA: 9.46/10.
-- 💻 Focused on Java Backend Development and Software Engineering.
-- 🌱 Exploring Spring Boot, Microservices and Cloud Computing.
-- ☁️ Working with AWS, Docker and CI/CD workflows.
-- 🧠 Solved 200+ problems on LeetCode and CodeChef.
-- 🚀 Interested in building scalable and real-world applications.
+Computer Science and Engineering student at KL University, passionate about software development, backend engineering and building practical applications.
 
----
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,cpp" />
-</p>
-
-**Backend Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate" />
-</p>
-
-**Frontend Development**
-<p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css" />
-</p>
-
-**Databases**
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
-
-**Cloud & DevOps**
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,github" />
-</p>
-
-**Developer Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman" />
-</p>
+- CGPA: 9.46/10
+- Strong foundation in Data Structures and Algorithms.
+- Developing backend applications using Java and Spring Boot.
+- Exploring Microservices, Cloud Computing and DevOps.
+- Hands-on experience with React.js, AWS and Docker.
+- Solved 200+ problems on LeetCode and CodeChef.
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
 
-### 1. CostGuard
+| Category | Technologies |
+|---|---|
+| Programming Languages | Java, Python, C, C++ |
+| Backend Development | Spring Boot, REST APIs, Microservices, Hibernate |
+| Frontend Development | React.js, JavaScript, HTML, CSS |
+| Databases | MySQL, PostgreSQL |
+| Cloud Technologies | AWS Lambda, API Gateway, Cost Explorer, CloudWatch, SNS |
+| DevOps & CI/CD | Docker, Docker Compose, GitHub Actions |
+| Developer Tools | Git, GitHub, Postman, VS Code |
+
+---
+
+## Featured Projects
+
+### CostGuard
 **AWS Cost Monitoring and Guardrails**
 
-- Developed a cloud cost monitoring application.
-- Implemented serverless backend processing.
+Cloud cost monitoring application designed to identify unusual AWS spending patterns and help prevent unexpected cloud expenditure.
+
+- Implemented serverless backend processing using AWS Lambda and API Gateway.
 - Integrated AWS Cost Explorer and CloudWatch.
-- Used Amazon SNS for cost-related notifications.
+- Developed cost-related notification workflows using Amazon SNS.
 
-**Technologies:** React.js, AWS Lambda, API Gateway, Cost Explorer, CloudWatch, SNS.
+**Tech Stack:** React.js, AWS Lambda, API Gateway, Cost Explorer, CloudWatch, SNS.
 
-### 2. DriveEase
+### DriveEase
 **Fleet Operations Management System**
 
-- Developed backend functionality for managing vehicles, users and bookings.
-- Built REST APIs using Spring Boot.
+Backend-focused fleet management application for managing vehicles, users and booking workflows.
+
+- Developed REST APIs using Spring Boot.
 - Organized application functionality into microservices.
-- Containerized application components using Docker.
-- Configured GitHub Actions for CI workflows.
+- Implemented Docker-based application containerization.
+- Configured GitHub Actions for continuous integration.
 
-**Technologies:** Java, Spring Boot, MySQL, Microservices, Docker, GitHub Actions.
+**Tech Stack:** Java, Spring Boot, MySQL, Microservices, Docker, GitHub Actions.
 
-### 3. FarmConnect
+### FarmConnect
 **Farmer-to-Buyer Web Platform**
 
-- Developed a platform connecting farmers with local buyers.
-- Built responsive React components.
+Web application connecting farmers with local buyers to facilitate agricultural trading.
+
+- Developed responsive interfaces using React.js.
+- Built reusable frontend components.
 - Deployed the application using Vercel.
 
-**Technologies:** React.js, JavaScript, Vercel.
+**Tech Stack:** React.js, JavaScript, Vercel.
 
-### 4. Election Management System
+### Election Management System
+**Election and Voter Management**
 
-- Developed backend services for managing election and voter records.
+Backend application for managing election and voter records.
+
+- Developed backend services using Spring Boot.
 - Designed relational database schemas.
 - Integrated MySQL for persistent data storage.
 
-**Technologies:** Java, Spring Boot, MySQL.
+**Tech Stack:** Java, Spring Boot, MySQL.
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
 - Solved 200+ coding problems on LeetCode and CodeChef.
-- Certificate of Appreciation – Smart India Hackathon 2025, KL University.
+- Certificate of Appreciation at Smart India Hackathon 2025, KL University.
 
 ---
 
-## 📜 Certifications
+## Certifications
 
-- AWS Certified Cloud Practitioner (CLF-C02) – AWS.
-- GitHub Copilot Certification – GitHub.
-- Operating Systems Basics – Cisco Networking Academy.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Yeswanth-22&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yeswanth-22&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yeswanth-22&theme=github-dark-blue&hide_border=true" />
-</p>
+- AWS Certified Cloud Practitioner (CLF-C02) — AWS.
+- GitHub Copilot Certification — GitHub.
+- Operating Systems Basics — Cisco Networking Academy.
 
 ---
 
-## 🤝 Connect With Me
+## Education
 
-<p>
-  <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">
-    LinkedIn
-  </a>
-  |
-  <a href="https://leetcode.com/u/kl_2400031534/">
-    LeetCode
-  </a>
-  |
-  <a href="https://www.codechef.com/users/yeswanth_22">
-    CodeChef
-  </a>
-</p>
+**KL University**
+
+Bachelor of Technology in Computer Science and Engineering
+
+2024 – 2028 | CGPA: 9.46/10
 
 ---
 
 <p align="center">
-  <b>Always learning. Always building. Always improving. 🚀</b>
+  <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">LinkedIn</a> ·
+  <a href="mailto:2400031534cse1@gmail.com">Email</a> ·
+  <a href="https://github.com/Yeswanth-22">GitHub</a>
 </p>
