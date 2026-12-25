@@ -1,10 +1,13 @@
 
-<h1 align="center">Peddi Yeswanth</h1>
+<h1 align="center">Hi, I'm Peddi Yeswanth</h1>
 
-<h3 align="center">Software Developer | Backend Engineering</h3>
+<h3 align="center">
+  Software Developer | Java Backend Developer
+</h3>
 
 <p align="center">
-  Java · Spring Boot · Microservices · React.js · AWS · Docker
+  Focused on building scalable backend applications,
+  distributed systems, and reliable software solutions.
 </p>
 
 <p align="center">
@@ -18,69 +21,105 @@
 
 ## About Me
 
-Computer Science and Engineering student at KL University, passionate about software development, backend engineering and building practical applications.
+I am a Computer Science and Engineering student at KL University
+with a strong interest in Software Engineering and Backend Development.
 
-- CGPA: 9.46/10
-- Strong foundation in Data Structures and Algorithms.
-- Developing backend applications using Java and Spring Boot.
-- Exploring Microservices, Cloud Computing and DevOps.
-- Hands-on experience with React.js, AWS and Docker.
+My primary focus is on developing backend applications using
+Java and Spring Boot, designing RESTful APIs, and working with
+microservices-based architectures. I also have experience with
+frontend development using React.js and building cloud-based
+solutions using AWS.
+
+I enjoy solving complex programming problems, exploring new
+technologies, and developing practical applications that address
+real-world challenges.
+
+- Pursuing B.Tech in Computer Science and Engineering.
+- CGPA: 9.46/10.
+- Strong foundation in Data Structures, Algorithms and OOP.
 - Solved 200+ problems on LeetCode and CodeChef.
+- Interested in Backend Engineering, Cloud Computing and DevOps.
 
 ---
 
 ## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming Languages | Java, Python, C, C++ |
-| Backend Development | Spring Boot, REST APIs, Microservices, Hibernate |
-| Frontend Development | React.js, JavaScript, HTML, CSS |
-| Databases | MySQL, PostgreSQL |
-| Cloud Technologies | AWS Lambda, API Gateway, Cost Explorer, CloudWatch, SNS |
-| DevOps & CI/CD | Docker, Docker Compose, GitHub Actions |
-| Developer Tools | Git, GitHub, Postman, VS Code |
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,html,css" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
+
+### Cloud & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
 
 ---
 
 ## Featured Projects
 
-### CostGuard
-**AWS Cost Monitoring and Guardrails**
+### CostGuard — AWS Cost Monitoring and Guardrails
 
-Cloud cost monitoring application designed to identify unusual AWS spending patterns and help prevent unexpected cloud expenditure.
+Cloud cost monitoring application designed to identify unusual
+AWS spending patterns and help prevent unexpected expenditure.
 
-- Implemented serverless backend processing using AWS Lambda and API Gateway.
+- Implemented serverless backend processing.
 - Integrated AWS Cost Explorer and CloudWatch.
 - Developed cost-related notification workflows using Amazon SNS.
 
-**Tech Stack:** React.js, AWS Lambda, API Gateway, Cost Explorer, CloudWatch, SNS.
+**Technologies:** React.js, AWS Lambda, API Gateway,
+Cost Explorer, CloudWatch, SNS.
 
-### DriveEase
-**Fleet Operations Management System**
+### DriveEase — Fleet Operations Management System
 
-Backend-focused fleet management application for managing vehicles, users and booking workflows.
+Backend-focused fleet management application for managing
+vehicles, users and booking workflows.
 
 - Developed REST APIs using Spring Boot.
 - Organized application functionality into microservices.
-- Implemented Docker-based application containerization.
+- Containerized application components using Docker.
 - Configured GitHub Actions for continuous integration.
 
-**Tech Stack:** Java, Spring Boot, MySQL, Microservices, Docker, GitHub Actions.
+**Technologies:** Java, Spring Boot, MySQL,
+Microservices, Docker, GitHub Actions.
 
-### FarmConnect
-**Farmer-to-Buyer Web Platform**
+### FarmConnect — Farmer-to-Buyer Platform
 
-Web application connecting farmers with local buyers to facilitate agricultural trading.
+Web application connecting farmers with local buyers.
 
 - Developed responsive interfaces using React.js.
 - Built reusable frontend components.
 - Deployed the application using Vercel.
 
-**Tech Stack:** React.js, JavaScript, Vercel.
+**Technologies:** React.js, JavaScript, Vercel.
 
 ### Election Management System
-**Election and Voter Management**
 
 Backend application for managing election and voter records.
 
@@ -88,14 +127,14 @@ Backend application for managing election and voter records.
 - Designed relational database schemas.
 - Integrated MySQL for persistent data storage.
 
-**Tech Stack:** Java, Spring Boot, MySQL.
+**Technologies:** Java, Spring Boot, MySQL.
 
 ---
 
 ## Achievements
 
 - Solved 200+ coding problems on LeetCode and CodeChef.
-- Certificate of Appreciation at Smart India Hackathon 2025, KL University.
+- Certificate of Appreciation — Smart India Hackathon 2025, KL University.
 
 ---
 
@@ -111,7 +150,7 @@ Backend application for managing election and voter records.
 
 **KL University**
 
-Bachelor of Technology in Computer Science and Engineering
+Bachelor of Technology — Computer Science and Engineering
 
 2024 – 2028 | CGPA: 9.46/10
 
