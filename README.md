@@ -1,19 +1,32 @@
-# Hi, I'm Peddi Yeswanth
 
-### Computer Science Student | Software Developer | Backend Development
+<h1 align="center">
+  Hi there, I'm Peddi Yeswanth! 👋
+</h1>
 
-I am a Computer Science and Engineering student at **KL University**, passionate about software development, backend engineering, and building practical technology solutions.
+<hr/>
 
-I enjoy transforming ideas into functional applications through problem-solving, software design, and continuous learning.
+<h3 align="center">
+  💻 Computer Science Student | Full-Stack Developer | Cloud & DevOps Enthusiast
+</h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">LinkedIn</a> ·
-  <a href="https://github.com/Yeswanth-22">GitHub</a> ·
-  <a href="https://leetcode.com/u/kl_2400031534/">LeetCode</a> ·
-  <a href="https://www.codechef.com/users/yeswanth_22">CodeChef</a>
+<h3 align="center">
+  🎓 Based in India | 🚀 Building Practical Software Solutions
+</h3>
+
+<br/>
+
+<p>
+  I'm a Computer Science and Engineering student passionate about
+  building full-stack applications, developing backend systems,
+  and exploring cloud technologies. I enjoy working with Java,
+  Spring Boot and React.js, while exploring AWS, Docker and
+  DevOps practices. I continuously improve my problem-solving
+  skills and enjoy turning innovative ideas into functional
+  applications.
 </p>
 
 ---
+
 
 ## About Me
 
@@ -58,7 +71,7 @@ Backend-focused application for managing vehicles, users and booking workflows.
 - Containerized application components using Docker.
 - Configured GitHub Actions for continuous integration.
 
-**Tech Stack:** Java, Spring Boot, MySQL, Microservices, Docker.
+**Tech Stack:** Java, Spring Boot, PostgresSQL, Microservices, Docker.
 
 ### FarmConnect
 **Farmer-to-Buyer Web Platform**
@@ -109,11 +122,27 @@ Bachelor of Technology in Computer Science and Engineering
 
 ---
 
-<p align="center">
-  <b>Learning, Building and Growing as a Software Developer.</b>
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">LinkedIn</a> ·
-  <a href="mailto:2400031534cse1@gmail.com">Email</a>
-</p>
+<div align="center">
+
+## 🌟 Let's Connect
+
+I'm always open to connecting with developers, collaborating on interesting projects, and discussing technology.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/peddi-yeswanth-583740369/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:2400031534cse1@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/Yeswanth-22">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+</div>
