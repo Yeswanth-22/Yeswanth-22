@@ -1,140 +1,119 @@
-&#x20;\<div align="center">
+\# Hi, I'm Peddi Yeswanth
 
-# PEDDI YESWANTH
+\### Computer Science Student | Software Developer | Backend Development
 
-### Computer Science & Engineering Student | Software Developer
+I am a Computer Science and Engineering student at \*\*KL University\*\*, passionate about software development, backend engineering, and building practical technology solutions.
 
-**Java Backend Development · Spring Boot · Microservices · React.js · AWS · Docker**
+I enjoy transforming ideas into functional applications through problem-solving, software design, and continuous learning.
 
-Building practical software applications and exploring backend engineering, cloud technologies and modern software development.
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/peddi-yeswanth-583740369/](https://www.linkedin.com/in/peddi-yeswanth-583740369/)">LinkedIn\</a> ·
+&#x20; \<a href="[https://github.com/Yeswanth-22](https://github.com/Yeswanth-22)">GitHub\</a> ·
+&#x20; \<a href="[https://leetcode.com/u/kl_2400031534/](https://leetcode.com/u/kl_2400031534/)">LeetCode\</a> ·
+&#x20; \<a href="[https://www.codechef.com/users/yeswanth_22](https://www.codechef.com/users/yeswanth_22)">CodeChef\</a>
+\</p>
 
-\<br/>
+\---
 
-\<a href="[https://www.linkedin.com/in/peddi-yeswanth-583740369/](https://www.linkedin.com/in/peddi-yeswanth-583740369/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto:2400031534cse1\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://github.com/Yeswanth-22](https://github.com/Yeswanth-22)">   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+\## About Me
 
-\<br/>
+\- Pursuing B.Tech in Computer Science and Engineering at KL University.
+\- Maintaining a CGPA of \*\*9.46/10\*\*.
+\- Focused on Java, Spring Boot and Backend Development.
+\- Exploring Microservices, Cloud Computing and DevOps.
+\- Experienced in developing applications using React.js and REST APIs.
+\- Solved \*\*200+ coding problems\*\* on LeetCode and CodeChef.
+\- Interested in building scalable applications and learning modern technologies.
 
-\<a href="[https://leetcode.com/u/kl_2400031534/](https://leetcode.com/u/kl_2400031534/)">   \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square\&logo=leetcode\&logoColor=black)" /> \</a> \<a href="[https://www.codechef.com/users/yeswanth_22](https://www.codechef.com/users/yeswanth_22)">   \<img src="[https://img.shields.io/badge/CodeChef-Profile-5B4638?style=flat-square&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=flat-square\&logo=codechef\&logoColor=white)" /> \</a>
+\---
 
-\</div>
+\## Technical Skills
 
----
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,spring,react,js,html,css,mysql,postgres,aws,docker,githubactions,git,github,vscode,postman](https://skillicons.dev/icons?i=java,python,c,cpp,spring,react,js,html,css,mysql,postgres,aws,docker,githubactions,git,github,vscode,postman)" />
+\</p>
 
-## About Me
+\---
 
-I am a Computer Science and Engineering student at **KL University**, interested in software engineering, backend development and building real-world applications.
+\## Featured Projects
 
-My primary focus is on Java backend development, Spring Boot and microservices architecture. I also explore frontend technologies and cloud platforms to develop complete software solutions.
+\### CostGuard
+\*\*AWS Cost Monitoring and Guardrails\*\*
 
-- **Education:** B.Tech in Computer Science and Engineering
-- **Academic Performance:** 9.46/10 CGPA
-- **Backend Development:** Java, Spring Boot, REST APIs, Microservices
-- **Frontend Development:** React.js, JavaScript
-- **Cloud & DevOps:** AWS, Docker, GitHub Actions
-- **Problem Solving:** 200+ problems solved on LeetCode and CodeChef
+Cloud cost monitoring application designed to identify unusual AWS spending patterns and help prevent unexpected cloud expenditure.
 
----
+\- Implemented serverless backend processing.
+\- Integrated AWS Cost Explorer and CloudWatch.
+\- Developed cost-related notification workflows using Amazon SNS.
 
-## Technical Skills
+\*\*Tech Stack:\*\* React.js, AWS Lambda, API Gateway, CloudWatch, SNS.
 
-\<div align="center">
+\### DriveEase
+\*\*Fleet Operations Management System\*\*
 
-\<img src="[https://skillicons.dev/icons?i=java,python,c,cpp,spring,react,js,html,css,mysql,postgres,aws,docker,githubactions,git,github,vscode,postman](https://skillicons.dev/icons?i=java,python,c,cpp,spring,react,js,html,css,mysql,postgres,aws,docker,githubactions,git,github,vscode,postman)" />
+Backend-focused application for managing vehicles, users and booking workflows.
 
-\</div>
+\- Developed REST APIs using Spring Boot.
+\- Organized application functionality into microservices.
+\- Containerized application components using Docker.
+\- Configured GitHub Actions for continuous integration.
 
----
+\*\*Tech Stack:\*\* Java, Spring Boot, MySQL, Microservices, Docker.
 
-## Featured Projects
+\### FarmConnect
+\*\*Farmer-to-Buyer Web Platform\*\*
 
-### 01. CostGuard
+A web platform connecting farmers with local buyers.
 
-**AWS Cost Monitoring and Guardrails**
+\- Developed responsive interfaces using React.js.
+\- Built reusable frontend components.
+\- Deployed the application using Vercel.
 
-A cloud cost monitoring application designed to identify unusual AWS spending patterns and help prevent unexpected cloud expenditure.
+\*\*Tech Stack:\*\* React.js, JavaScript, Vercel.
 
-- Implemented serverless backend processing.
-- Integrated AWS Cost Explorer and CloudWatch.
-- Developed cost-related notification workflows using Amazon SNS.
+\### Election Management System
+\*\*Election and Voter Management\*\*
 
-**Technologies:** React.js, AWS Lambda, API Gateway, Cost Explorer, CloudWatch, SNS.
+Backend application for managing election and voter records.
 
-### 02. DriveEase
+\- Developed backend services using Spring Boot.
+\- Designed relational database schemas.
+\- Integrated MySQL for persistent data storage.
 
-**Fleet Operations Management System**
+\*\*Tech Stack:\*\* Java, Spring Boot, MySQL.
 
-A backend-focused application for managing vehicles, users and booking workflows using a microservices architecture.
+\---
 
-- Developed REST APIs using Spring Boot.
-- Organized application functionality into microservices.
-- Containerized application components using Docker.
-- Configured GitHub Actions for continuous integration.
+\## Education
 
-**Technologies:** Java, Spring Boot, MySQL, Microservices, Docker, GitHub Actions.
-
-### 03. FarmConnect
-
-**Farmer-to-Buyer Web Platform**
-
-A web platform connecting farmers with local buyers to facilitate agricultural trading.
-
-- Developed responsive interfaces using React.js.
-- Built reusable frontend components.
-- Deployed the application using Vercel.
-
-**Technologies:** React.js, JavaScript, Vercel.
-
-### 04. Election Management System
-
-**Election and Voter Management**
-
-A backend application for managing election and voter records.
-
-- Developed backend services using Spring Boot.
-- Designed relational database schemas.
-- Integrated MySQL for persistent data storage.
-
-**Technologies:** Java, Spring Boot, MySQL.
-
----
-
-## Education
-
-**KL University**
+\*\*KL University\*\*
 
 Bachelor of Technology in Computer Science and Engineering
 
-2024 – 2028 | **CGPA: 9.46/10**
+2024 – 2028 | CGPA: 9.46/10
 
----
+\---
 
-## Achievements
+\## Achievements
 
-- Solved 200+ coding problems on LeetCode and CodeChef.
-- Certificate of Appreciation — Smart India Hackathon 2025, KL University.
+\- Solved 200+ coding problems on LeetCode and CodeChef.
+\- Certificate of Appreciation – Smart India Hackathon 2025, KL University.
 
----
+\---
 
-## Certifications
+\## Certifications
 
-- AWS Certified Cloud Practitioner (CLF-C02) — AWS.
-- GitHub Copilot Certification — GitHub.
-- Operating Systems Basics — Cisco Networking Academy.
+\- AWS Certified Cloud Practitioner (CLF-C02)
+\- GitHub Copilot Certification
+\- Operating Systems Basics – Cisco Networking Academy
 
----
+\---
 
-\<div align="center">
+\<p align="center">
+&#x20; \<b>Learning, Building and Growing as a Software Developer.\</b>
+\</p>
 
-### CONNECT WITH ME
-
-\<a href="[https://www.linkedin.com/in/peddi-yeswanth-583740369/](https://www.linkedin.com/in/peddi-yeswanth-583740369/)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Peddi_Yeswanth-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Peddi_Yeswanth-0A66C2?style=for-the-badge\&logo=linkedin)" />
-\</a>
-
-\<a href="mailto:2400031534cse1\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-2400031534cse1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-2400031534cse1%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\<a href="[https://github.com/Yeswanth-22](https://github.com/Yeswanth-22)">   \<img src="[https://img.shields.io/badge/GitHub-Yeswanth--22-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Yeswanth--22-181717?style=for-the-badge\&logo=github)" /> \</a>
-
-**Learning. Building. Growing.**
-
-\</div>
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/peddi-yeswanth-583740369/](https://www.linkedin.com/in/peddi-yeswanth-583740369/)">LinkedIn\</a> ·
+&#x20; \<a href="mailto:2400031534cse1@gmail.com">Email\</a>
+\</p>  replace it above modification
